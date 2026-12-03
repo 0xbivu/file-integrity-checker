@@ -224,3 +224,7 @@ cargo test --release --locked
 ```
 
 The test suite uses temporary files, a live Linux file watcher, and local alert fixtures. It covers comparison events, scan and report settings, symlinks and non-UTF-8 paths, unreadable entries, baseline tampering, staged updates, history retention, and alert request formats. The implementation forbids unsafe Rust.
+
+## Credits
+
+Built by 0xbivu with OpenAI Codex.
